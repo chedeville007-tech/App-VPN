@@ -18,6 +18,7 @@
     watchlistResults: document.getElementById("watchlist-results"),
     watchCount: document.getElementById("watch-count"),
     toast: document.getElementById("toast"),
+    sourceBadge: document.getElementById("source-badge"),
     navBtns: Array.from(document.querySelectorAll(".nav-btn")),
     views: {
       search: document.getElementById("view-search"),
@@ -182,6 +183,9 @@
     try {
       allProducts = await StockAPI.fetchProducts();
       renderSearchResults();
+      const isLive = StockAPI.getSource() === "live";
+      el.sourceBadge.textContent = isLive ? "Connecté — données live" : "Bêta — données de démo";
+      el.sourceBadge.classList.toggle("badge-live", isLive);
     } catch (err) {
       el.results.innerHTML = `<p class="empty-state">${err.message}</p>`;
     }

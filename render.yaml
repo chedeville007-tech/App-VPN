@@ -1,0 +1,22 @@
+services:
+  - name: stockeurope-api
+    type: web
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DIRECT_URL
+        sync: false
+      - key: ALLOWED_ORIGIN
+        sync: false
+
+  - name: stockeurope-web
+    type: web
+    runtime: static
+    rootDir: web
+    staticPublishPath: .
+    buildCommand: echo "site statique, aucune compilation necessaire"
