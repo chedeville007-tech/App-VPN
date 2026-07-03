@@ -1,0 +1,69 @@
+[
+  {
+    "id": "ps5-slim-825",
+    "name": "PlayStation 5 Slim (825 Go)",
+    "category": "Consoles",
+    "emoji": "🎮",
+    "offers": [
+      { "country": "FR", "flag": "🇫🇷", "store": "Amazon.fr",   "price": 549.99, "currency": "EUR", "stock": "out", "url": "https://www.amazon.fr/" },
+      { "country": "FR", "flag": "🇫🇷", "store": "Fnac",        "price": 549.99, "currency": "EUR", "stock": "out", "url": "https://www.fnac.com/" },
+      { "country": "DE", "flag": "🇩🇪", "store": "Amazon.de",   "price": 559.00, "currency": "EUR", "stock": "in",  "url": "https://www.amazon.de/" },
+      { "country": "DE", "flag": "🇩🇪", "store": "MediaMarkt",  "price": 554.00, "currency": "EUR", "stock": "in",  "url": "https://www.mediamarkt.de/" },
+      { "country": "BE", "flag": "🇧🇪", "store": "Coolblue",    "price": 559.99, "currency": "EUR", "stock": "low", "url": "https://www.coolblue.be/" },
+      { "country": "NL", "flag": "🇳🇱", "store": "Bol.com",     "price": 549.00, "currency": "EUR", "stock": "in",  "url": "https://www.bol.com/" },
+      { "country": "ES", "flag": "🇪🇸", "store": "Amazon.es",   "price": 559.99, "currency": "EUR", "stock": "out", "url": "https://www.amazon.es/" },
+      { "country": "IT", "flag": "🇮🇹", "store": "Amazon.it",   "price": 559.99, "currency": "EUR", "stock": "out", "url": "https://www.amazon.it/" }
+    ]
+  },
+  {
+    "id": "switch-2",
+    "name": "Nintendo Switch 2",
+    "category": "Consoles",
+    "emoji": "🕹️",
+    "offers": [
+      { "country": "FR", "flag": "🇫🇷", "store": "Cdiscount",   "price": 469.99, "currency": "EUR", "stock": "out", "url": "https://www.cdiscount.com/" },
+      { "country": "FR", "flag": "🇫🇷", "store": "Darty",       "price": 469.99, "currency": "EUR", "stock": "out", "url": "https://www.darty.com/" },
+      { "country": "DE", "flag": "🇩🇪", "store": "Saturn",      "price": 469.00, "currency": "EUR", "stock": "out", "url": "https://www.saturn.de/" },
+      { "country": "BE", "flag": "🇧🇪", "store": "Vanden Borre","price": 479.00, "currency": "EUR", "stock": "in",  "url": "https://www.vandenborre.be/" },
+      { "country": "NL", "flag": "🇳🇱", "store": "Coolblue",    "price": 469.00, "currency": "EUR", "stock": "in",  "url": "https://www.coolblue.nl/" },
+      { "country": "ES", "flag": "🇪🇸", "store": "PcComponentes","price": 475.00, "currency": "EUR", "stock": "low", "url": "https://www.pccomponentes.com/" },
+      { "country": "IT", "flag": "🇮🇹", "store": "Unieuro",     "price": 479.90, "currency": "EUR", "stock": "out", "url": "https://www.unieuro.it/" }
+    ]
+  },
+  {
+    "id": "clim-reversible-2500w",
+    "name": "Climatiseur réversible 2500W",
+    "category": "Électroménager",
+    "emoji": "❄️",
+    "offers": [
+      { "country": "FR", "flag": "🇫🇷", "store": "Boulanger",   "price": 399.00, "currency": "EUR", "stock": "out", "url": "https://www.boulanger.com/" },
+      { "country": "FR", "flag": "🇫🇷", "store": "Darty",       "price": 419.00, "currency": "EUR", "stock": "out", "url": "https://www.darty.com/" },
+      { "country": "DE", "flag": "🇩🇪", "store": "Otto",        "price": 409.00, "currency": "EUR", "stock": "in",  "url": "https://www.otto.de/" },
+      { "country": "BE", "flag": "🇧🇪", "store": "MediaMarkt",  "price": 415.00, "currency": "EUR", "stock": "in",  "url": "https://www.mediamarkt.be/" },
+      { "country": "NL", "flag": "🇳🇱", "store": "Coolblue",    "price": 405.00, "currency": "EUR", "stock": "low", "url": "https://www.coolblue.nl/" }
+    ]
+  },
+  {
+    "id": "lave-linge-hublot-9kg",
+    "name": "Lave-linge hublot 9kg",
+    "category": "Électroménager",
+    "emoji": "🧺",
+    "offers": [
+      { "country": "FR", "flag": "🇫🇷", "store": "Boulanger",   "price": 449.00, "currency": "EUR", "stock": "in",  "url": "https://www.boulanger.com/" },
+      { "country": "DE", "flag": "🇩🇪", "store": "MediaMarkt",  "price": 439.00, "currency": "EUR", "stock": "in",  "url": "https://www.mediamarkt.de/" },
+      { "country": "ES", "flag": "🇪🇸", "store": "El Corte Inglés", "price": 459.00, "currency": "EUR", "stock": "out", "url": "https://www.elcorteingles.es/" }
+    ]
+  },
+  {
+    "id": "carte-graphique-rtx",
+    "name": "Carte graphique RTX (dernière génération)",
+    "category": "Informatique",
+    "emoji": "🖥️",
+    "offers": [
+      { "country": "FR", "flag": "🇫🇷", "store": "LDLC",        "price": 899.00, "currency": "EUR", "stock": "out", "url": "https://www.ldlc.com/" },
+      { "country": "DE", "flag": "🇩🇪", "store": "Amazon.de",   "price": 909.00, "currency": "EUR", "stock": "out", "url": "https://www.amazon.de/" },
+      { "country": "IT", "flag": "🇮🇹", "store": "MediaWorld",  "price": 919.00, "currency": "EUR", "stock": "in",  "url": "https://www.mediaworld.it/" },
+      { "country": "NL", "flag": "🇳🇱", "store": "Bol.com",     "price": 899.99, "currency": "EUR", "stock": "low", "url": "https://www.bol.com/" }
+    ]
+  }
+]
